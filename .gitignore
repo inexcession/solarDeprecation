@@ -7,6 +7,10 @@ Thumbs.db
 .env
 
 
+# Python
+__pycache__/
+*.py[cod]
+
 # Private utility exports and raw directories
 /*.csv
 *.private.*
